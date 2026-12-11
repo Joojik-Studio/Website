@@ -1,5 +1,5 @@
 {
-  "effectiveDate": "2026-10-11",
+  "effectiveDate": "2026-12-11",
   "locales": {
     "en": {
       "title": "Privacy Policy",
@@ -9,10 +9,11 @@
       "sections": [
         {
           "id": "local-data",
-          "title": "Data on your device",
+          "title": "Data on your device and configuration updates",
           "paragraphs": [
-            "Block Tower has no game account or cloud progress service and does not ask for your name, phone number or email to play. Progress, unfinished attempts, coins, energy, inventory, settings, acceptance and advertising configuration, review-prompt state and records needed to deliver purchases and prevent duplicate grants are stored in the app's private storage on your device.",
-            "A local save backup helps recover from some file corruption. Android automatic app backup is disabled, and manufacturer device transfers are not guaranteed. Clearing app data, uninstalling or changing devices may lose progress and consumed items; recovery is not guaranteed."
+            "Block Tower has no game account or cloud progress service and does not ask for your name, phone number or email to play. Progress, unfinished attempts, coins, energy, inventory, settings, daily-reward history and reminder preferences, acceptance and advertising configuration, review-prompt state and records needed to deliver purchases and prevent duplicate grants are stored in the app's private storage on your device.",
+            "A local save backup helps recover from some file corruption. Android automatic app backup is disabled, and manufacturer device transfers are not guaranteed. Clearing app data, uninstalling or changing devices may lose progress and consumed items; recovery is not guaranteed.",
+            "After acceptance of the Terms, store builds periodically request public store configuration and Persian text updates over HTTPS from joojikstudio.ir while the app is open, and cache valid bundles locally so offline play continues working. These requests do not upload your save progress, purchase receipts or Analytics events, though standard network connection data such as IP address is visible to hosting infrastructure."
           ],
           "bullets": []
         },
@@ -31,9 +32,9 @@
           "id": "advertising",
           "title": "Advertising",
           "paragraphs": [
-            "Myket and Cafe Bazaar versions use Tapsell Mediation with its Legacy adapter. The advertising service starts automatically when the app launches and may initialize before the legal welcome. The game requests ads after acceptance of the Terms and verification of the no-ads entitlement. Ad personalization is enabled in these versions, with no in-game switch to change it. Android advertising-ID controls still apply.",
-            "Tapsell may process app and device information, available advertising and other technical identifiers, network information such as IP addresses, diagnostics, ad impressions and interactions for ad delivery and personalization, measurement, troubleshooting and fraud prevention.",
-            "Rewarded ads are optional. The lifetime no-ads purchase suppresses banners and interstitial ads and provides the relevant reward and continue benefits locally. It does not turn off Analytics or guarantee that advertising SDK initialization and all provider processing stop. Tapsell's privacy policy: https://developer.tapsell.ir/docs/sdk/policies/privacy-policy"
+            "Myket and Cafe Bazaar versions use Adivery by default and can switch to Tapsell Mediation with its Legacy adapter through configuration updates. Adivery is configured when the game first requests a permitted ad. Tapsell also starts automatically when the app launches and may initialize before the legal welcome, even when Adivery is selected. Game ad requests wait for acceptance of the Terms and verification of the no-ads entitlement.",
+            "These providers may process app and device information, available advertising and other technical identifiers, network information such as IP addresses, diagnostics, ad impressions and interactions for ad delivery, personalization, measurement, troubleshooting and fraud prevention. There is no in-game advertising-personalization switch. Tapsell personalization is enabled; the integrated Adivery service has no equivalent game-controlled setting. Android advertising-ID controls still apply.",
+            "Rewarded ads are optional. The lifetime no-ads purchase suppresses banners and interstitial ads and provides the relevant reward and continue benefits locally. It does not turn off Analytics or crash diagnostics, or guarantee that advertising SDK initialization and all provider processing stop. Adivery information: https://adivery.com/ ; Tapsell privacy policy: https://developer.tapsell.ir/docs/sdk/policies/privacy-policy"
           ],
           "bullets": []
         },
@@ -41,15 +42,34 @@
           "id": "analytics",
           "title": "Optional game analytics",
           "paragraphs": [
-            "We use Google Analytics for Firebase to understand game use, progression and the in-game economy and improve Block Tower. General activity events, such as game entry, level activity and results, coin grants and spending, booster use, purchase fulfillment, ad impressions and rewards, are sent to Google with related values, app version and distribution store.",
+            "We use Google Analytics for Firebase to understand how people play and improve Block Tower. Google receives general activity data, including level entry and results, entry blocked by insufficient energy, coin grants and spending, booster use, purchase fulfillment, ad impressions and rewards, ad provider, app version and distribution store. When the game fulfills a purchase made in the current checkout and can read the price quoted by the store, it sends that amount in Iranian rials for revenue reporting.",
             "The service also processes an app-instance identifier, automatic usage events and technical app, device and network information, which may be used to derive approximate location. These identifiers do not make the data anonymous. The game does not send individual moves or swipes, purchase receipts or tokens, checkout payloads, signatures, names, phone numbers or emails as custom Analytics events.",
-            "In builds with Analytics enabled, collection defaults on after acceptance of the Terms. You can turn off Analytics (آمار بازی) in Settings without limiting play. This stops collection and application event dispatch and clears cached Analytics data on the device; it does not delete data already uploaded to Google. Firebase advertising-ID collection and advertising personalization are disabled independently of Tapsell's advertising settings.",
-            "The game discards custom events generated while offline. Once an event is handed to Firebase, its SDK controls batching, caching and uploading."
+            "In builds with Analytics enabled, collection defaults on after acceptance of the Terms. You can turn off Analytics (آمار بازی) in Settings and continue playing. This stops Firebase collection and clears its cached analytics data on the device. Previously uploaded data remains subject to Google's retention policies. Firebase advertising-ID collection and advertising personalization are disabled independently of the advertising providers.",
+            "The game discards custom Firebase events generated while offline. Once Firebase receives an event from the game, its SDK controls batching, caching and uploading."
           ],
           "bullets": [
             "How Google uses information from apps that use its services: https://policies.google.com/technologies/partner-sites",
             "Google privacy policy: https://policies.google.com/privacy"
           ]
+        },
+        {
+          "id": "diagnostics",
+          "title": "Crash, error and performance diagnostics",
+          "paragraphs": [
+            "We use Sentry (Functional Software, Inc.) to detect and fix crashes, C# and native Android errors, application freezes and performance issues. Sentry receives a pseudonymous installation identifier, crash and error stack traces, freeze thread dumps, technical app, device, operating system, graphics and network metadata including IP addresses, session stability counts, sampled startup, scene and operation performance traces, frame, memory and garbage-collection metrics, structured operational logs and game breadcrumbs such as active scene, level number and result, booster use, store product ID or error code and configuration status.",
+            "When an error is captured, the SDK may also attach a screenshot of the rendered game screen and the active scene object hierarchy to help reproduce visual or state bugs. The game does not send your name, phone number, email address, purchase receipt tokens, checkout payloads, signatures or payment credentials to Sentry. Screenshots are not automatically scrubbed for text.",
+            "Crash and error diagnostics start automatically when the app launches so early engine and native crashes can be diagnosed, cache unsent reports locally while offline, and remain active independently of the optional Analytics switch and the no-ads purchase."
+          ],
+          "bullets": ["Sentry privacy policy: https://sentry.io/privacy/"]
+        },
+        {
+          "id": "daily-reward-reminders",
+          "title": "Daily rewards and local reminders",
+          "paragraphs": [
+            "Daily-reward history and reminder preferences are stored on your device. On supported Android devices, the game requests notification permission. If reminders and system permission are enabled, leaving the game can schedule a one-time pair of local evening reminders for the following two days. Earning the relevant reward cancels covered reminders.",
+            "These reminders do not use a remote notification server or register a push token. You can block notifications in Android settings. The in-game reminder action is available before the pair is scheduled."
+          ],
+          "bullets": []
         },
         {
           "id": "support",
@@ -63,7 +83,7 @@
           "id": "retention-and-privacy-requests",
           "title": "Retention and your privacy requests",
           "paragraphs": [
-            "Local records remain until removed or reset. Support correspondence is kept as needed to handle requests, disputes and legal duties. Retention by Google, Tapsell and the stores depends on service settings and the relevant provider policies.",
+            "Local records remain until removed or reset. Support correspondence is kept as needed to handle requests, disputes and legal duties. Retention by Google, Adivery, Tapsell, Sentry and the stores depends on service settings and the relevant provider policies.",
             "Clearing local data, turning off Analytics or buying no ads does not automatically delete records held by those providers. For questions or requests to access, correct or delete information, contact joojik.studio@gmail.com. Handling provider-held data depends on identifying the relevant records and the service's available procedures; remote deletion is not guaranteed. Your applicable legal rights remain unaffected."
           ],
           "bullets": []
@@ -100,10 +120,11 @@
       "sections": [
         {
           "id": "local-data",
-          "title": "داده‌های روی دستگاه شما",
+          "title": "داده‌های روی دستگاه شما و به‌روزرسانی تنظیمات",
           "paragraphs": [
-            "Block Tower حساب کاربری یا ذخیرهٔ ابریِ پیشرفت ندارد و برای بازی‌کردن نام، شمارهٔ تلفن یا ایمیل نمی‌خواهد. پیشرفت، تلاش‌های ناتمام مراحل، سکه، انرژی، اقلام، تنظیمات، وضعیت پذیرش شرایط و تنظیمات تبلیغاتی، وضعیت درخواست امتیاز و سوابق لازم برای تحویل خرید و جلوگیری از تحویل تکراری، در فضای اختصاصی برنامه روی دستگاه ذخیره می‌شوند.",
-            "نسخهٔ پشتیبان محلی به بازیابی برخی خرابی‌های فایل کمک می‌کند. پشتیبان‌گیری خودکار Android غیرفعال است و انتقال داده توسط سازندهٔ دستگاه تضمین نمی‌شود. پاک‌کردن داده‌های برنامه، حذف برنامه یا تعویض دستگاه ممکن است پیشرفت و اقلام مصرف‌شده را از بین ببرد؛ بازیابی تضمین‌شده نیست."
+            "Block Tower حساب کاربری یا ذخیرهٔ ابریِ پیشرفت ندارد و برای بازی‌کردن نام، شمارهٔ تلفن یا ایمیل نمی‌خواهد. پیشرفت، تلاش‌های ناتمام مراحل، سکه، انرژی، اقلام، تنظیمات بازی، سابقهٔ پاداش روزانه و تنظیمات یادآوری، وضعیت پذیرش شرایط و تنظیمات تبلیغاتی، وضعیت درخواست امتیاز و سوابق لازم برای تحویل خرید و جلوگیری از تحویل تکراری، در فضای اختصاصی برنامه روی دستگاه ذخیره می‌شوند.",
+            "نسخهٔ پشتیبان محلی به بازیابی برخی خرابی‌های فایل کمک می‌کند. پشتیبان‌گیری خودکار Android غیرفعال است و انتقال داده توسط سازندهٔ دستگاه تضمین نمی‌شود. پاک‌کردن داده‌های برنامه، حذف برنامه یا تعویض دستگاه ممکن است پیشرفت و اقلام مصرف‌شده را از بین ببرد؛ بازیابی تضمین‌شده نیست.",
+            "پس از پذیرش شرایط استفاده، نسخه‌های فروشگاهی هنگام بازبودن برنامه به‌صورت دوره‌ای فایل‌های عمومی تنظیمات فروشگاه و متن‌های فارسی را از طریق HTTPS از joojikstudio.ir درخواست می‌کنند و بسته‌های معتبر را محلی ذخیره می‌کنند تا بازی در حالت آفلاین هم کار کند. در این درخواست‌ها پیشرفت ذخیرهٔ بازی، رسید خرید یا رویدادهای آماری شما ارسال نمی‌شود، هرچند اطلاعات معمول اتصال شبکه مانند نشانی IP برای زیرساخت میزبانی قابل مشاهده است."
           ],
           "bullets": []
         },
@@ -122,9 +143,9 @@
           "id": "advertising",
           "title": "تبلیغات",
           "paragraphs": [
-            "نسخه‌های مایکت و کافه‌بازار از Tapsell Mediation با آداپتر Legacy استفاده می‌کنند. سرویس تبلیغاتی هنگام شروع برنامه خودکار راه‌اندازی می‌شود و ممکن است پیش از نمایش صفحهٔ پذیرش شرایط آغاز به کار کند. بازی پس از پذیرش شرایط استفاده و بررسی وضعیت خرید حذف تبلیغات، درخواست تبلیغ می‌دهد. شخصی‌سازی تبلیغات در این نسخه‌ها فعال است و گزینه‌ای در بازی برای تغییر آن وجود ندارد. کنترل‌های شناسهٔ تبلیغاتی Android همچنان برقرارند.",
-            "تپسل ممکن است اطلاعات برنامه و دستگاه، شناسهٔ تبلیغاتیِ در دسترس و دیگر شناسه‌های فنی، اطلاعات شبکه مانند نشانی IP، داده‌های عیب‌یابی و اطلاعات نمایش و تعامل با تبلیغ را برای ارائه و شخصی‌سازی تبلیغ، سنجش، رفع اشکال و مقابله با تقلب پردازش کند.",
-            "تبلیغات پاداش‌دار اختیاری‌اند. خرید دائمی حذف تبلیغات، بنر و تبلیغات بین‌مرحله‌ای را متوقف می‌کند و مزایای مربوط به پاداش و ادامهٔ بازی را محلی فراهم می‌سازد. این خرید آمار بازی را خاموش نمی‌کند و توقف راه‌اندازی SDK تبلیغاتی و همهٔ پردازش‌های ارائه‌دهنده را تضمین نمی‌کند. سیاست حریم خصوصی تپسل: https://developer.tapsell.ir/docs/sdk/policies/privacy-policy"
+            "نسخه‌های مایکت و کافه‌بازار به‌طور پیش‌فرض از ادیوری (Adivery) استفاده می‌کنند و با به‌روزرسانی تنظیمات می‌توانند به Tapsell Mediation با آداپتر Legacy تغییر کنند. ادیوری هنگام نخستین درخواست مجاز تبلیغ راه‌اندازی می‌شود. تپسل نیز هنگام شروع برنامه خودکار آغاز به کار می‌کند و حتی با انتخاب ادیوری، ممکن است پیش از صفحهٔ پذیرش شرایط راه‌اندازی شود. درخواست تبلیغِ بازی تا پذیرش شرایط استفاده و بررسی وضعیت خرید حذف تبلیغات انجام نمی‌شود.",
+            "این ارائه‌دهندگان ممکن است اطلاعات برنامه و دستگاه، شناسهٔ تبلیغاتیِ در دسترس و دیگر شناسه‌های فنی، اطلاعات شبکه مانند نشانی IP، داده‌های عیب‌یابی و اطلاعات نمایش و تعامل با تبلیغ را برای ارائه و شخصی‌سازی تبلیغ، سنجش، رفع اشکال و مقابله با تقلب پردازش کنند. گزینه‌ای در بازی برای تغییر شخصی‌سازی تبلیغات وجود ندارد. شخصی‌سازی تپسل فعال است؛ سرویس ادیوریِ استفاده‌شده تنظیم معادلی در اختیار بازی نمی‌گذارد. کنترل‌های شناسهٔ تبلیغاتی Android همچنان برقرارند.",
+            "تماشای تبلیغات جایزه‌دار اختیاری است. خرید دائمی حذف تبلیغات، درخواست بنر و تبلیغات بین‌مرحله‌ای را متوقف می‌کند و مزایای مربوط به جایزه و ادامهٔ بازی را محلی ارائه می‌دهد. این خرید آمار بازی یا عیب‌یابی خطا را خاموش نمی‌کند و تضمینی برای توقف راه‌اندازی SDKهای تبلیغاتی یا همهٔ پردازش‌های ارائه‌دهنده نیست. اطلاعات ادیوری: https://adivery.com/ ؛ سیاست حریم خصوصی تپسل: https://developer.tapsell.ir/docs/sdk/policies/privacy-policy"
           ],
           "bullets": []
         },
@@ -132,15 +153,34 @@
           "id": "analytics",
           "title": "آمار اختیاری بازی",
           "paragraphs": [
-            "برای شناخت استفاده، پیشرفت و اقتصاد درون‌بازی و بهبود Block Tower از Google Analytics for Firebase استفاده می‌کنیم. رویدادهای کلی مانند ورود به بازی، فعالیت و نتیجهٔ مراحل، دریافت و خرج سکه، استفاده از کمک‌ها، تحویل خرید، نمایش تبلیغ و پاداش‌ها، همراه با مقادیر مربوط، نسخهٔ برنامه و فروشگاه توزیع به Google ارسال می‌شوند.",
+            "برای شناخت شیوهٔ بازی کاربران و بهبود Block Tower از Google Analytics for Firebase استفاده می‌کنیم. اطلاعات کلی فعالیت، از جمله ورود به مراحل و نتیجهٔ آن‌ها، جلوگیری از ورود به‌دلیل کمبود انرژی، دریافت و خرج سکه، استفاده از کمک‌ها، تحویل خرید، نمایش تبلیغ و پاداش‌ها، ارائه‌دهندهٔ تبلیغ، نسخهٔ برنامه و فروشگاه توزیع به Google ارسال می‌شود. وقتی بازی خریدی را در همان فرایند پرداخت تحویل دهد و بتواند قیمت اعلام‌شده از سوی فروشگاه را بخواند، آن مبلغ را به ریال ایران برای گزارش درآمد ارسال می‌کند.",
             "این سرویس شناسهٔ نمونهٔ برنامه، رویدادهای خودکار استفاده و اطلاعات فنی برنامه، دستگاه و شبکه را نیز پردازش می‌کند؛ اطلاعات شبکه ممکن است برای تعیین موقعیت تقریبی استفاده شود. وجود این شناسه‌ها به معنی ناشناس‌بودن داده نیست. بازی حرکت‌ها یا کشیدن‌های تک‌به‌تک، رسید یا توکن خرید، داده‌های درخواست پرداخت، امضاها، نام، شمارهٔ تلفن یا ایمیل را به‌عنوان رویداد سفارشی آمار ارسال نمی‌کند.",
-            "در نسخه‌هایی که آمار فعال است، جمع‌آوری پس از پذیرش شرایط استفاده به‌طور پیش‌فرض روشن می‌شود. می‌توانید «آمار بازی» را از تنظیمات خاموش کنید، بدون اینکه بازی محدود شود. این کار جمع‌آوری و ارسال رویدادهای برنامه را متوقف و داده‌های آماری ذخیره‌شده روی دستگاه را پاک می‌کند؛ داده‌های قبلاً ارسال‌شده به Google حذف نمی‌شوند. جمع‌آوری شناسهٔ تبلیغاتی و شخصی‌سازی تبلیغاتی در Firebase، مستقل از تنظیمات تبلیغاتی تپسل، غیرفعال است.",
-            "بازی رویدادهای سفارشی ایجادشده در حالت آفلاین را کنار می‌گذارد. پس از تحویل رویداد به Firebase، دسته‌بندی، ذخیرهٔ موقت و بارگذاری آن توسط SDK همان سرویس انجام می‌شود."
+            "در نسخه‌هایی که آمار فعال است، جمع‌آوری پس از پذیرش شرایط استفاده به‌طور پیش‌فرض روشن می‌شود. می‌توانید «آمار بازی» را از تنظیمات خاموش کنید و به بازی ادامه دهید. این کار جمع‌آوری Firebase را متوقف می‌کند و داده‌های آماری ذخیره‌شدهٔ آن را از دستگاه پاک می‌کند. نگهداری داده‌های قبلاً ارسال‌شده تابع سیاست‌های Google است. جمع‌آوری شناسهٔ تبلیغاتی و شخصی‌سازی تبلیغاتی در Firebase، مستقل از ارائه‌دهندگان تبلیغات، غیرفعال است.",
+            "بازی رویدادهای سفارشی Firebase را که در حالت آفلاین ثبت شده‌اند کنار می‌گذارد. پس از تحویل رویداد از بازی به Firebase، دسته‌بندی، ذخیرهٔ موقت و ارسال آن بر عهدهٔ SDK همان سرویس است."
           ],
           "bullets": [
             "نحوهٔ استفادهٔ Google از اطلاعات برنامه‌هایی که از خدماتش استفاده می‌کنند: https://policies.google.com/technologies/partner-sites",
             "سیاست حریم خصوصی Google: https://policies.google.com/privacy"
           ]
+        },
+        {
+          "id": "diagnostics",
+          "title": "عیب‌یابی خطا، کرش و کارایی",
+          "paragraphs": [
+            "برای شناسایی و رفع کرش‌ها، خطاهای C# و بومی Android، قفل‌شدن برنامه و مشکلات کارایی از سرویس Sentry (شرکت Functional Software, Inc.) استفاده می‌کنیم. اطلاعاتی مانند ردیابی پشتهٔ خطا و کرش، وضعیت نخ‌ها هنگام توقف برنامه، مشخصات فنی برنامه، دستگاه، سیستم‌عامل، گرافیک و شبکه از جمله نشانی IP، شمارش پایداری نشست‌ها، نمونه‌های زمان‌بندی راه‌اندازی، بارگذاری صحنه و عملیات، شاخص‌های فریم، حافظه و جمع‌آوری زباله، گزارش‌های ساختاریافتهٔ عملیاتی و ردپای رخدادهای بازی مانند صحنهٔ فعال، شماره و نتیجهٔ مرحله، استفاده از کمک‌ها، شناسهٔ محصول یا کد خطای فروشگاه و وضعیت تنظیمات برای Sentry ارسال می‌شود. این داده‌ها شامل یک شناسهٔ مستعار برای نصب برنامه نیز می‌شوند که حساب کاربری بازی نیست.",
+            "هنگام ثبت خطا ممکن است تصویر صفحهٔ بازی در همان لحظه و ساختار اشیای صحنهٔ فعال نیز پیوست شود تا بازتولید اشکال‌های دیداری یا وضعیتی ممکن باشد. بازی نام، شمارهٔ تلفن، ایمیل، توکن رسید خرید، داده‌های درخواست پرداخت، امضاها یا اطلاعات پرداخت شما را برای Sentry ارسال نمی‌کند. متنِ تصویرهای پیوست به‌طور خودکار پاک‌سازی نمی‌شود.",
+            "عیب‌یابی کرش و خطا هنگام شروع برنامه به‌طور خودکار فعال می‌شود تا خطاهای ابتدایی موتور و لایهٔ بومی قابل تشخیص باشند، گزارش‌های ارسال‌نشده را در حالت آفلاین به‌صورت محلی نگه می‌دارد و مستقل از کلید اختیاری «آمار بازی» و خرید حذف تبلیغات فعال می‌ماند."
+          ],
+          "bullets": ["سیاست حریم خصوصی Sentry: https://sentry.io/privacy/"]
+        },
+        {
+          "id": "daily-reward-reminders",
+          "title": "پاداش روزانه و یادآوری‌های محلی",
+          "paragraphs": [
+            "سابقهٔ پاداش روزانه و تنظیمات یادآوری روی دستگاه شما نگهداری می‌شوند. در دستگاه‌های اندرویدیِ پشتیبانی‌شده، بازی اجازهٔ نمایش اعلان می‌خواهد. اگر یادآوری و مجوز سیستم فعال باشند، خروج از بازی می‌تواند یک جفت یادآوریِ محلیِ عصرگاهی برای دو روز بعد زمان‌بندی کند. دریافت پاداش مربوط، یادآوری‌های آن روز و روزهای پیش از آن را لغو می‌کند.",
+            "این یادآوری‌ها از سرور اعلان راه دور استفاده نمی‌کنند و توکن پوش ثبت نمی‌کنند. می‌توانید اعلان‌ها را در تنظیمات Android مسدود کنید. گزینهٔ یادآوری در بازی پیش از زمان‌بندی این جفت اعلان در دسترس است."
+          ],
+          "bullets": []
         },
         {
           "id": "support",
@@ -154,7 +194,7 @@
           "id": "retention-and-privacy-requests",
           "title": "نگهداری داده و درخواست‌های حریم خصوصی",
           "paragraphs": [
-            "سوابق محلی تا زمان حذف یا بازنشانی باقی می‌مانند. مکاتبات پشتیبانی تا زمان نیاز برای رسیدگی به درخواست، اختلاف یا تکلیف قانونی نگهداری می‌شوند. نگهداری داده نزد Google، تپسل و فروشگاه‌ها به تنظیمات خدمات و سیاست‌های ارائه‌دهندهٔ مربوط بستگی دارد.",
+            "سوابق محلی تا زمان حذف یا بازنشانی باقی می‌مانند. مکاتبات پشتیبانی تا زمان نیاز برای رسیدگی به درخواست، اختلاف یا تکلیف قانونی نگهداری می‌شوند. نگهداری داده نزد Google، ادیوری، تپسل، Sentry و فروشگاه‌ها به تنظیمات خدمات و سیاست‌های ارائه‌دهندهٔ مربوط بستگی دارد.",
             "پاک‌کردن داده‌های محلی، خاموش‌کردن آمار یا خرید حذف تبلیغات، سوابق نزد این ارائه‌دهندگان را خودکار حذف نمی‌کند. برای پرسش یا درخواست دسترسی، اصلاح یا حذف اطلاعات با joojik.studio@gmail.com تماس بگیرید. رسیدگی به داده‌های نزد ارائه‌دهندگان به شناسایی سوابق مربوط و روش‌های در دسترس آن خدمت بستگی دارد؛ حذف داده از سرور تضمین‌شده نیست. حقوق قانونی قابل اعمال شما محفوظ است."
           ],
           "bullets": []

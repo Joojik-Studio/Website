@@ -1,5 +1,5 @@
 {
-  "effectiveDate": "2026-10-11",
+  "effectiveDate": "2026-12-11",
   "locales": {
     "en": {
       "title": "Terms of Service",
@@ -43,10 +43,10 @@
         },
         {
           "id": "advertising-and-analytics",
-          "title": "Advertising and optional analytics",
+          "title": "Advertising, diagnostics and optional analytics",
           "paragraphs": [
-            "The game may show ads; rewarded ads are optional. The Privacy Policy explains advertising data processing, personalization and the effect of the no-ads purchase.",
-            "Where enabled, Google Analytics for Firebase measures general game use to help us improve the game. Collection defaults on after acceptance of the Terms and can be turned off using Analytics (آمار بازی) in Settings without limiting play. This control is separate from advertising; see the Privacy Policy for details."
+            "The game may show ads; rewarded ads are optional. The Privacy Policy explains advertising data processing, personalization, automatic crash and error diagnostics through Sentry, and the effect of the no-ads purchase.",
+            "Where enabled, Google Analytics for Firebase measures general game use to help us improve the game. Analytics collection defaults on after acceptance of the Terms. You can turn off Analytics (آمار بازی) in Settings and continue playing. This control is separate from advertising and automatic crash diagnostics. See the Privacy Policy for details."
           ],
           "bullets": []
         },
@@ -55,7 +55,8 @@
           "title": "Updates and local progress",
           "paragraphs": [
             "We may update the game to fix problems or change or add content. No schedule or number of future levels is guaranteed.",
-            "There is no game account or cloud progress service. Progress is stored on your device. Uninstalling, clearing app data, corruption or changing devices may lose progress and consumed items. Recovery of all data is not guaranteed. These limitations do not exclude responsibilities or rights that cannot be waived under applicable law."
+            "There is no game account or cloud progress service. Progress is stored on your device. Uninstalling, clearing app data, corruption or changing devices may lose progress and consumed items. Recovery of all data is not guaranteed. These limitations do not exclude responsibilities or rights that cannot be waived under applicable law.",
+            "Configuration and text updates may be downloaded from the studio website. Optional daily-reward reminders are local notifications controlled by Android permission and settings; availability and timing are not guaranteed."
           ],
           "bullets": []
         },
@@ -111,10 +112,10 @@
         },
         {
           "id": "advertising-and-analytics",
-          "title": "تبلیغات و آمار اختیاری",
+          "title": "تبلیغات، عیب‌یابی و آمار اختیاری",
           "paragraphs": [
-            "بازی ممکن است تبلیغات نمایش دهد؛ تبلیغات پاداش‌دار اختیاری‌اند. سیاست حریم خصوصی، پردازش داده‌های تبلیغاتی، شخصی‌سازی و اثر خرید حذف تبلیغات را توضیح می‌دهد.",
-            "در نسخه‌های فعال، Google Analytics for Firebase استفادهٔ کلی از بازی را برای کمک به بهبود آن می‌سنجد. جمع‌آوری پس از پذیرش شرایط استفاده به‌طور پیش‌فرض روشن است و می‌توانید «آمار بازی» را از تنظیمات خاموش کنید، بدون اینکه بازی محدود شود. این کنترل مستقل از تبلیغات است؛ جزئیات در سیاست حریم خصوصی آمده است."
+            "بازی ممکن است تبلیغات نمایش دهد؛ تبلیغات پاداش‌دار اختیاری‌اند. سیاست حریم خصوصی، پردازش داده‌های تبلیغاتی، شخصی‌سازی، عیب‌یابی خودکار کرش و خطا از طریق Sentry و اثر خرید حذف تبلیغات را توضیح می‌دهد.",
+            "در نسخه‌هایی که این خدمات فعال‌اند، Google Analytics for Firebase استفادهٔ کلی از بازی را برای بهبود آن می‌سنجد. جمع‌آوری آمار پس از پذیرش شرایط استفاده به‌طور پیش‌فرض روشن است. می‌توانید «آمار بازی» را از تنظیمات خاموش کنید و به بازی ادامه دهید. این کنترل مستقل از تبلیغات و عیب‌یابی خودکار کرش است. جزئیات در سیاست حریم خصوصی آمده است."
           ],
           "bullets": []
         },
@@ -123,7 +124,8 @@
           "title": "به‌روزرسانی و پیشرفت محلی",
           "paragraphs": [
             "ممکن است بازی را برای رفع مشکل یا تغییر و افزودن محتوا به‌روزرسانی کنیم. زمان‌بندی یا تعداد مراحل آینده تضمین نمی‌شود.",
-            "بازی حساب کاربری یا ذخیرهٔ ابریِ پیشرفت ندارد. پیشرفت روی دستگاه شما نگهداری می‌شود. حذف برنامه، پاک‌کردن داده‌ها، خرابی یا تعویض دستگاه ممکن است پیشرفت و اقلام مصرف‌شده را از بین ببرد. بازیابی همهٔ داده‌ها تضمین‌شده نیست. این محدودیت‌ها مسئولیت‌ها یا حقوقی را که طبق قانون قابل اعمال نمی‌توان از آن‌ها چشم‌پوشی کرد، حذف نمی‌کنند."
+            "بازی حساب کاربری یا ذخیرهٔ ابریِ پیشرفت ندارد. پیشرفت روی دستگاه شما نگهداری می‌شود. حذف برنامه، پاک‌کردن داده‌ها، خرابی یا تعویض دستگاه ممکن است پیشرفت و اقلام مصرف‌شده را از بین ببرد. بازیابی همهٔ داده‌ها تضمین‌شده نیست. این محدودیت‌ها مسئولیت‌ها یا حقوقی را که طبق قانون قابل اعمال نمی‌توان از آن‌ها چشم‌پوشی کرد، حذف نمی‌کنند.",
+            "به‌روزرسانی تنظیمات و متن‌ها ممکن است از وب‌سایت استودیو دریافت شود. یادآوری‌های اختیاریِ پاداش روزانه، اعلان‌های محلی هستند که با مجوز و تنظیمات Android کنترل می‌شوند؛ دسترسی و زمان نمایش آن‌ها تضمین‌شده نیست."
           ],
           "bullets": []
         },
