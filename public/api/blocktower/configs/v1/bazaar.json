@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "release-1.3.0-2026-12-11",
+  "revision": "release-1.3.0-2026-12-12-wins-5-10",
   "store": "bazaar",
   "economy": {
     "firstClearCoins": 10,
@@ -63,8 +63,8 @@
     "cooldownSeconds": 3600,
     "continueMoves": 5,
     "continueSeconds": 30,
-    "minimumWins": 3,
-    "maximumWins": 6,
+    "minimumWins": 5,
+    "maximumWins": 10,
     "minimumAttempts": 4,
     "maximumAttempts": 6,
     "protectedThroughLevel": 10,
