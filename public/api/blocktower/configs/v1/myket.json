@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "release-1.3.0-2026-12-12-wins-5-10",
+  "revision": "release-1.3.1-2026-12-14-persian-brand",
   "store": "myket",
   "economy": {
     "firstClearCoins": 10,
@@ -112,9 +112,9 @@
     "privacy": "https://joojikstudio.ir/fa/games/block-tower/privacy-policy/"
   },
   "localization": {
-    "version": "7bbc100014b13521",
-    "path": "localization/fa/7bbc100014b13521.json",
-    "sha256": "7bbc100014b13521e8222bda30f419be981dbf6870bed75918b8b08a43fc8860"
+    "version": "16c948133d8dff77",
+    "path": "localization/fa/16c948133d8dff77.json",
+    "sha256": "16c948133d8dff77be094859c269aca43457cbf68a5991a5e964ea5817e390a7"
   },
   "fetch": {
     "intervalHours": 24,
