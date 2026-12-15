@@ -1,5 +1,5 @@
 {
-  "effectiveDate": "2026-12-11",
+  "effectiveDate": "2026-12-15",
   "locales": {
     "en": {
       "title": "Privacy Policy",
@@ -53,6 +53,17 @@
           ]
         },
         {
+          "id": "install-attribution",
+          "title": "Install attribution and sessions",
+          "paragraphs": [
+            "In Myket and Cafe Bazaar builds that include Adtrace, we use it to measure where installs come from, how campaigns perform, and when the app is used. Adtrace may process available Android advertising and other technical identifiers, app and device details, IP addresses, install and session timestamps, and available store referrer or campaign information. Android controls for the advertising ID still apply.",
+            "Adtrace starts after acceptance of the Terms when Analytics is enabled. You can turn off Analytics (آمار بازی) in Settings and continue playing. This disables Adtrace collection and pauses delivery. The SDK can keep queued records on your device and send them if you turn Analytics back on. Records already sent remain subject to Adtrace's retention settings and policies."
+          ],
+          "bullets": [
+            "Adtrace privacy information at https://adtrace.io/privacy-policy"
+          ]
+        },
+        {
           "id": "diagnostics",
           "title": "Crash, error and performance diagnostics",
           "paragraphs": [
@@ -83,7 +94,7 @@
           "id": "retention-and-privacy-requests",
           "title": "Retention and your privacy requests",
           "paragraphs": [
-            "Local records remain until removed or reset. Support correspondence is kept as needed to handle requests, disputes and legal duties. Retention by Google, Adivery, Tapsell, Sentry and the stores depends on service settings and the relevant provider policies.",
+            "Local records remain until removed or reset. Support correspondence is kept as needed to handle requests, disputes and legal duties. Retention by Google, Adivery, Tapsell, Adtrace, Sentry and the stores depends on service settings and the relevant provider policies.",
             "Clearing local data, turning off Analytics or buying no ads does not automatically delete records held by those providers. For questions or requests to access, correct or delete information, contact joojik.studio@gmail.com. Handling provider-held data depends on identifying the relevant records and the service's available procedures; remote deletion is not guaranteed. Your applicable legal rights remain unaffected."
           ],
           "bullets": []
@@ -164,6 +175,17 @@
           ]
         },
         {
+          "id": "install-attribution",
+          "title": "سنجش منبع نصب و نشست‌های بازی",
+          "paragraphs": [
+            "در نسخه‌های مایکت و کافه‌بازار که ادتریس (Adtrace) را دارند، از آن برای سنجش منبع نصب، عملکرد کمپین‌ها و زمان استفاده از بازی بهره می‌بریم. ادتریس ممکن است شناسهٔ تبلیغاتی در دسترس اندروید و دیگر شناسه‌های فنی، مشخصات برنامه و دستگاه، نشانی IP، زمان نصب و نشست‌ها و اطلاعات در دسترس دربارهٔ منبع نصب در فروشگاه یا کمپین را پردازش کند. کنترل‌های اندروید برای شناسهٔ تبلیغاتی همچنان برقرار است.",
+            "ادتریس پس از پذیرش شرایط استفاده و در صورت روشن‌بودن «آمار بازی» راه‌اندازی می‌شود. می‌توانید «آمار بازی» را از تنظیمات خاموش کنید و به بازی ادامه دهید. این کار جمع‌آوری داده توسط ادتریس را متوقف و ارسال داده را معلق می‌کند. SDK ممکن است داده‌های در صف ارسال را روی دستگاه نگه دارد و با روشن‌شدن دوبارهٔ آمار، آن‌ها را ارسال کند. نگهداری داده‌های قبلاً ارسال‌شده تابع تنظیمات و سیاست‌های ادتریس است."
+          ],
+          "bullets": [
+            "اطلاعات حریم خصوصی ادتریس در https://adtrace.io/privacy-policy"
+          ]
+        },
+        {
           "id": "diagnostics",
           "title": "عیب‌یابی خطا، کرش و کارایی",
           "paragraphs": [
@@ -194,7 +216,7 @@
           "id": "retention-and-privacy-requests",
           "title": "نگهداری داده و درخواست‌های حریم خصوصی",
           "paragraphs": [
-            "سوابق محلی تا زمان حذف یا بازنشانی باقی می‌مانند. مکاتبات پشتیبانی تا زمان نیاز برای رسیدگی به درخواست، اختلاف یا تکلیف قانونی نگهداری می‌شوند. نگهداری داده نزد Google، ادیوری، تپسل، Sentry و فروشگاه‌ها به تنظیمات خدمات و سیاست‌های ارائه‌دهندهٔ مربوط بستگی دارد.",
+            "سوابق محلی تا زمان حذف یا بازنشانی باقی می‌مانند. مکاتبات پشتیبانی تا زمان نیاز برای رسیدگی به درخواست، اختلاف یا تکلیف قانونی نگهداری می‌شوند. نگهداری داده نزد Google، ادیوری، تپسل، ادتریس، Sentry و فروشگاه‌ها به تنظیمات خدمات و سیاست‌های ارائه‌دهندهٔ مربوط بستگی دارد.",
             "پاک‌کردن داده‌های محلی، خاموش‌کردن آمار یا خرید حذف تبلیغات، سوابق نزد این ارائه‌دهندگان را خودکار حذف نمی‌کند. برای پرسش یا درخواست دسترسی، اصلاح یا حذف اطلاعات با joojik.studio@gmail.com تماس بگیرید. رسیدگی به داده‌های نزد ارائه‌دهندگان به شناسایی سوابق مربوط و روش‌های در دسترس آن خدمت بستگی دارد؛ حذف داده از سرور تضمین‌شده نیست. حقوق قانونی قابل اعمال شما محفوظ است."
           ],
           "bullets": []
