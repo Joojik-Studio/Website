@@ -1,5 +1,5 @@
 {
-  "effectiveDate": "2026-12-15",
+  "effectiveDate": "2026-12-18",
   "locales": {
     "en": {
       "title": "Privacy Policy",
@@ -75,10 +75,11 @@
         },
         {
           "id": "daily-reward-reminders",
-          "title": "Daily rewards and local reminders",
+          "title": "Daily rewards, reminders and game announcements",
           "paragraphs": [
             "Daily-reward history and reminder preferences are stored on your device. On supported Android devices, the game requests notification permission. If reminders and system permission are enabled, leaving the game can schedule a one-time pair of local evening reminders for the following two days. Earning the relevant reward cancels covered reminders.",
-            "These reminders do not use a remote notification server or register a push token. You can block notifications in Android settings. The in-game reminder action is available before the pair is scheduled."
+            "Reward reminders are scheduled on your device. The in-game reminder action is available before the pair is scheduled.",
+            "We use Google Firebase Cloud Messaging for game announcements. After you accept the Terms and when Android allows notifications, the app registers with Google and subscribes to the shared announcements topic. Google processes an app installation identifier, a push registration token and technical data needed for delivery. We send the same announcement to subscribers through Firebase and keep no separate token database. You can block game announcements or all app notifications in Android settings. The in-game reminder setting controls reward reminders, and the Analytics setting controls Analytics."
           ],
           "bullets": []
         },
@@ -197,10 +198,11 @@
         },
         {
           "id": "daily-reward-reminders",
-          "title": "پاداش روزانه و یادآوری‌های محلی",
+          "title": "پاداش روزانه، یادآوری‌ها و اعلان‌های بازی",
           "paragraphs": [
             "سابقهٔ پاداش روزانه و تنظیمات یادآوری روی دستگاه شما نگهداری می‌شوند. در دستگاه‌های اندرویدیِ پشتیبانی‌شده، بازی اجازهٔ نمایش اعلان می‌خواهد. اگر یادآوری و مجوز سیستم فعال باشند، خروج از بازی می‌تواند یک جفت یادآوریِ محلیِ عصرگاهی برای دو روز بعد زمان‌بندی کند. دریافت پاداش مربوط، یادآوری‌های آن روز و روزهای پیش از آن را لغو می‌کند.",
-            "این یادآوری‌ها از سرور اعلان راه دور استفاده نمی‌کنند و توکن پوش ثبت نمی‌کنند. می‌توانید اعلان‌ها را در تنظیمات Android مسدود کنید. گزینهٔ یادآوری در بازی پیش از زمان‌بندی این جفت اعلان در دسترس است."
+            "یادآوری‌های پاداش روی دستگاه شما زمان‌بندی می‌شوند. گزینهٔ یادآوری در بازی پیش از زمان‌بندی این جفت اعلان در دسترس است.",
+            "برای ارسال اعلان‌های بازی از Google Firebase Cloud Messaging استفاده می‌کنیم. پس از پذیرش شرایط استفاده و در صورت فعال بودن مجوز اعلان در اندروید، برنامه نزد Google ثبت می‌شود و به کانال مشترک دریافت اعلان‌ها می‌پیوندد. Google شناسهٔ نصب برنامه، توکن ثبت اعلان و داده‌های فنی لازم برای رساندن پیام را پردازش می‌کند. ما از طریق Firebase اعلان یکسانی برای مشترکان می‌فرستیم و پایگاه دادهٔ جداگانه‌ای برای توکن‌ها نداریم. در تنظیمات اندروید می‌توانید اعلان‌های بازی یا همهٔ اعلان‌های برنامه را مسدود کنید. گزینهٔ یادآوری در بازی، یادآوری پاداش را کنترل می‌کند و گزینهٔ «آمار بازی» مربوط به جمع‌آوری آمار است."
           ],
           "bullets": []
         },
